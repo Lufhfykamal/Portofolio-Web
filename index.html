@@ -6,20 +6,32 @@
   <title>Lufhfy Anandika | Portfolio</title>
   <!-- Link CDN Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Menyembunyikan scrollbar bawaan agar slider tetap estetik */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
 </head>
-<body class="bg-[#FBFBFB]">
+<body class="bg-[#FBFBFB] scroll-smooth">
 
-  <!-- MASUKKAN KODE HERO SECTION DI SINI -->
   <section class="min-h-screen text-[#111111] font-sans antialiased selection:bg-purple-200">
+    <!-- Navigasi -->
     <nav class="max-w-7xl mx-auto px-6 py-8 flex justify-between items-center">
-      <div class="text-xl font-bold tracking-tight">LAP.</div>
+      <div class="text-xl font-bold tracking-tight">Lufhfy Anandika</div>
       <div class="space-x-8 text-sm font-medium text-gray-500">
         <a href="#about" class="hover:text-black transition-colors duration-300">About</a>
         <a href="#skills" class="hover:text-black transition-colors duration-300">Skills</a>
+        <a href="#projects" class="hover:text-black transition-colors duration-300">Projects</a>
         <a href="#contact" class="hover:text-black transition-colors duration-300">Contact</a>
       </div>
     </nav>
 
+    <!-- Hero Section -->
     <div class="max-w-7xl mx-auto px-6 pt-20 pb-32 flex flex-col justify-center min-h-[calc(100vh-100px)]">
       <div class="overflow-hidden mb-6">
         <span class="inline-block text-sm uppercase tracking-widest text-purple-600 font-semibold animate-pulse">
@@ -34,9 +46,10 @@
       <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-start mt-8">
         <div class="md:col-span-4">
           <div class="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-tr from-purple-500 to-indigo-600 p-1 shadow-xl">
-            <div class="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden">
-              <span class="text-gray-400 text-sm">Profile Avatar</span>
-            </div>
+<div class="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden relative">
+  <span class="absolute text-gray-400 text-sm font-mono text-[10px] z-0">L.A.P</span>
+  <img src="assets/profile/L.png" alt="Lufhfy Anandika Pratama" class="w-full h-full object-cover relative z-10">
+</div>
           </div>
         </div>
         <div class="md:col-span-6 md:col-start-6">
@@ -48,6 +61,518 @@
               Discover More ↓
             </a>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About dan Skills -->
+  <section id="about" class="py-32 bg-white border-t border-gray-100 text-[#111111]">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+        
+        <!-- Judul Kiri Sticky -->
+        <div class="md:col-span-4">
+          <h2 class="text-xs uppercase tracking-widest text-gray-400 font-bold sticky top-12">
+            01 / Background & Tech Stack
+          </h2>
+        </div>
+        
+        <!-- Isi Deskripsi & Kartu Skills -->
+        <div class="md:col-span-8 space-y-16">
+          <div class="max-w-2xl">
+            <h3 class="text-2xl md:text-4xl font-bold tracking-tight mb-6">
+              Driven by structural integrity and intentional design decisions.
+            </h3>
+            <p class="text-gray-600 leading-relaxed text-lg">
+              Saat ini saya sedang mengasah keterampilan di SMKN 10 Semarang dengan berfokus pada pengembangan antarmuka pengguna (Frontend) dan desain UI/UX yang intuitif. Saya senang menciptakan tampilan yang modern, mudah digunakan, dan memberikan pengalaman pengguna yang nyaman. Selain itu, saya juga memiliki ketertarikan pada desain poster sebagai media komunikasi visual serta terus mengembangkan kemampuan dasar dalam video editing untuk menghasilkan konten yang lebih menarik.
+            </p>
+          </div>
+
+          <!-- Grid System Keahlian (Skills) -->
+          <div id="skills" class="pt-8">
+            <h4 class="text-sm font-bold uppercase tracking-wider text-gray-900 mb-8">Core Capabilities</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <!-- Skill 1 -->
+              <div class="p-6 bg-[#FBFBFB] rounded-2xl border border-gray-100 hover:border-purple-200 transition-all duration-300 group">
+                <span class="text-xs font-mono text-purple-600 block mb-2">01</span>
+                <h5 class="font-bold text-lg mb-1 group-hover:text-purple-600 transition-colors">Frontend Development</h5>
+                <p class="text-sm text-gray-500">Building responsive and interactive web interfaces using HTML, CSS, JavaScript, Tailwind CSS, and modern frontend technologies.</p>
+              </div>
+              <!-- Skill 2 -->
+              <div class="p-6 bg-[#FBFBFB] rounded-2xl border border-gray-100 hover:border-purple-200 transition-all duration-300 group">
+                <span class="text-xs font-mono text-purple-600 block mb-2">02</span>
+                <h5 class="font-bold text-lg mb-1 group-hover:text-purple-600 transition-colors">UI/UX Design</h5>
+                <p class="text-sm text-gray-500">Designing intuitive digital experiences through wireframes, prototypes, design systems, and user-centered interfaces in Figma.</p>
+              </div>
+              <!-- Skill 3 -->
+              <div class="p-6 bg-[#FBFBFB] rounded-2xl border border-gray-100 hover:border-purple-200 transition-all duration-300 group">
+                <span class="text-xs font-mono text-purple-600 block mb-2">03</span>
+                <h5 class="font-bold text-lg mb-1 group-hover:text-purple-600 transition-colors">Visual Design</h5>
+                <p class="text-sm text-gray-500">Creating posters, social media graphics, and other visual assets with clean layouts, typography, and strong visual communication.</p>
+              </div>
+              <!-- Skill 4 -->
+              <div class="p-6 bg-[#FBFBFB] rounded-2xl border border-gray-100 hover:border-purple-200 transition-all duration-300 group">
+                <span class="text-xs font-mono text-purple-600 block mb-2">04</span>
+                <h5 class="font-bold text-lg mb-1 group-hover:text-purple-600 transition-colors">AI Automation</h5>
+                <p class="text-sm text-gray-500">Leveraging AI tools and advanced framework workflows to streamline automated systems, prompt architectures, and everyday productivity.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================= -->
+  <!-- Showcase Produk Berdasarkan Kategori Kreatif & Teknik                     -->
+  <!-- ========================================================================= -->
+  <section id="projects" class="py-32 bg-[#FBFBFB] border-t border-gray-100 text-[#111111]">
+    <div class="max-w-7xl mx-auto px-6">
+      
+      <!-- Header Section -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-20">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-purple-600 font-bold block mb-4">02 / Project Catalog</span>
+          <h2 class="text-3xl md:text-5xl font-bold tracking-tighter">Multi-Disciplinary Works</h2>
+        </div>
+        <p class="text-gray-500 text-sm max-w-sm mt-4 md:mt-0 leading-relaxed font-medium">
+          A comprehensive breakdown of engineering, digital design, and automated systems built across various creative segments.
+        </p>
+      </div>
+
+      <!-- CONTAINER UTAMA KATEGORI -->
+      <div class="space-y-24">
+
+        <!-- KATEGORI 1: UI/UX DESIGN -->
+        <div class="border-b border-gray-200 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 sticky top-12">
+              <span class="text-xs font-mono text-purple-600 font-bold block mb-2">Category 01</span>
+              <h3 class="text-2xl font-bold tracking-tight mb-3">UI/UX Design</h3>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4">Focusing on high-fidelity responsive wireframing, advanced Auto-Layout, and interactive prototypes built with strict design constraints.</p>
+              <span class="inline-block bg-purple-50 text-purple-700 font-mono text-[10px] font-bold px-2.5 py-1 rounded-full">Primary Tool: Figma</span>
+            </div>
+            
+            <div class="md:col-span-8 space-y-8">
+              
+              <!-- Item UI/UX 1: UPT Kearsipan UNNES Revamp -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="relative">
+                  <!-- Area Slider Horizontal -->
+                  <div class="aspect-[16/9] flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar bg-gray-100">
+                    
+                    <!-- Halaman 1 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/upt/upt1.png" alt="UNNES Landing Page" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">01 / Tampilan Awal web</span>
+                    </div>
+                    
+                    <!-- Halaman 2 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/upt/upt2.png" alt="UNNES Dashboard" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">02 / Main Content</span>
+                    </div>
+                    
+                    <!-- Halaman 3 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/upt/upt3.png" alt="UNNES Document View" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">03 / Gallery kolaborasi dan news</span>
+                    </div>
+
+                    <!-- Halaman 4 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/upt/upt4.png" alt="UNNES Document View" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">04 / Footer</span>
+                    </div>
+
+                  </div>
+                  
+                  <!-- Indikator Swipe -->
+                  <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none opacity-70 group-hover:opacity-100 transition-opacity">
+                    <span class="bg-white/90 text-gray-900 text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm border border-gray-100">Swipe →</span>
+                  </div>
+                </div>
+
+                <!-- Info Detail -->
+                <div class="p-5 flex justify-between items-center">
+                  <div>
+                    <h4 class="font-bold text-base mb-1">UPT Kearsipan UNNES Interface Revamp</h4>
+                    <p class="text-xs text-gray-500">Transforming historical file archiving structures into modern web-based workflows.</p>
+                  </div>
+                  <span class="text-[10px] font-mono bg-purple-50 text-purple-700 px-2.5 py-1 rounded-md font-semibold">4 Screens</span>
+                </div>
+              </div>
+
+              <!-- Item UI/UX 2: Presensi PKL -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="relative">
+                  <!-- Area Slider Horizontal -->
+                  <div class="aspect-[16/9] flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar bg-gray-100">
+                    
+                    <!-- Halaman 1 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/absensi pkl/Loading.jpg" alt="Aplikasi Absensi Loading" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">01 / Loading Aplikasi Absensi PKL</span>
+                    </div>
+                    
+                    <!-- Halaman 2 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/absensi pkl/Beranda.jpg" alt="Aplikasi Absensi Beranda" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">02 / Beranda</span>
+                    </div>
+
+                    <!-- Halaman 3 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/absensi pkl/Presensi Masuk.jpg" alt="Aplikasi Absensi Presensi Masuk" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">03 / Presensi Masuk</span>
+                    </div>
+
+                    <!-- Halaman 4 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/absensi pkl/Logbook.jpg" alt="Aplikasi Absensi Logbook" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">04 / Logbook Harian</span>
+                    </div>
+
+                    <!-- Halaman 5 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/absensi pkl/Profile.jpg" alt="Aplikasi Absensi Profil" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">05 / Profile Karyawan</span>
+                    </div>
+
+                  </div>
+                  
+                  <!-- Indikator Swipe -->
+                  <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none opacity-70 group-hover:opacity-100 transition-opacity">
+                    <span class="bg-white/90 text-gray-900 text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm border border-gray-100">Swipe →</span>
+                  </div>
+                </div>
+
+                <!-- Info Detail -->
+                <div class="p-5 flex justify-between items-center">
+                  <div>
+                    <h4 class="font-bold text-base mb-1">Presensi PKL</h4>
+                    <p class="text-xs text-gray-500">Presensi PKL mobile app designed to simplify student attendance tracking during internships.</p>
+                  </div>
+                  <span class="text-[10px] font-mono bg-purple-50 text-purple-700 px-2.5 py-1 rounded-md font-semibold">5 Screens</span>
+                </div>
+              </div>
+
+              <!-- Item UI/UX 3: Damar Koji Studio (Custom Streaming) -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="relative">
+                  <!-- Area Slider Horizontal -->
+                  <div class="aspect-[16/9] flex overflow-x-auto snap-x snap-mandatory scroll-smooth no-scrollbar bg-gray-100">
+                    
+                    <!-- Halaman 1 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/gup/beranda.png" alt="Anime Streaming Home" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">01 / Beranda</span>
+                    </div>
+                    
+                    <!-- Halaman 2 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/gup/Isi konten.png" alt="Anime Streaming Detail" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">02 / Main Content Detail</span>
+                    </div>
+
+                    <!-- Halaman 3 -->
+                    <div class="w-full flex-shrink-0 snap-start relative">
+                      <img src="assets/gup/streaming.png" alt="Anime Video Player" class="w-full h-full object-cover">
+                      <span class="absolute bottom-4 left-4 bg-black/70 text-[#FBFBFB] backdrop-blur-sm text-[10px] px-3 py-1 rounded-full font-mono">03 / Video Streaming Player</span>
+                    </div>
+
+                  </div>
+                  
+                  <!-- Indikator Swipe -->
+                  <div class="absolute inset-y-0 right-4 flex items-center pointer-events-none opacity-70 group-hover:opacity-100 transition-opacity">
+                    <span class="bg-white/90 text-gray-900 text-[10px] font-bold px-2.5 py-1 rounded-full shadow-sm border border-gray-100">Swipe →</span>
+                  </div>
+                </div>
+
+                <!-- Info Detail -->
+                <div class="p-5 flex justify-between items-center">
+                  <div>
+                    <h4 class="font-bold text-base mb-1">Damar Koji Studio - Custom Streaming Interface</h4>
+                    <p class="text-xs text-gray-500">Anime-themed multimedia streaming platform dashboard featuring complex grid components.</p>
+                  </div>
+                  <span class="text-[10px] font-mono bg-purple-50 text-purple-700 px-2.5 py-1 rounded-md font-semibold">3 Screens</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORI 2: FRONTEND DEVELOPMENT -->
+        <div class="border-b border-gray-200 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 sticky top-12">
+              <span class="text-xs font-mono text-emerald-600 font-bold block mb-2">Category 02</span>
+              <h3 class="text-2xl font-bold tracking-tight mb-3">Frontend Development</h3>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4">Building pixel-perfect, highly reactive responsive web applications based on modern semantic code architectures.</p>
+              <span class="inline-block bg-emerald-50 text-emerald-700 font-mono text-[10px] font-bold px-2.5 py-1 rounded-full">Stack: Next.js, Tailwind CSS, PHP</span>
+            </div>
+            
+            <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Item Frontend 1 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[4/3] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/Frontend/manlog.png" alt="Logistics Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Web Kejurusan Manajemen Logistik</h4>
+                  <p class="text-xs text-gray-500 mb-2">Website portal interaktif untuk mempromosikan jurusan Manajemen Logistik sekolah.</p>
+                  <span class="text-[10px] font-mono bg-gray-100 text-gray-600 px-2 py-0.5 rounded">Tailwind CSS</span>
+                </div>
+              </div>
+              
+              <!-- Item Frontend 2 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[4/3] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/Frontend/upt.png" alt="Attendance Website" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Website Absensi UPT Kearsipan UNNES</h4>
+                  <p class="text-xs text-gray-500 mb-2">Sistem aplikasi absensi mandiri terintegrasi untuk internal staf UPT Kearsipan UNNES.</p>
+                  <span class="text-[10px] font-mono bg-gray-100 text-gray-600 px-2 py-0.5 rounded">PHP Native & MySQL</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORI 3: POSTER DESIGN -->
+        <div class="border-b border-gray-200 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 sticky top-12">
+              <span class="text-xs font-mono text-blue-600 font-bold block mb-2">Category 03</span>
+              <h3 class="text-2xl font-bold tracking-tight mb-3">Poster Design</h3>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4">Graphic layout executions concentrating on color theory balance, strong focal grids, and concise hierarchy communication.</p>
+              <span class="inline-block bg-blue-50 text-blue-700 font-mono text-[10px] font-bold px-2.5 py-1 rounded-full">Tools: Photoshop / Illustrator</span>
+            </div>
+            
+            <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Item Poster 1 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[3/4] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/poster/Mein.jpeg" alt="Poster Kutipan Sejarah" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Kutipan Sejarah</h4>
+                  <p class="text-xs text-gray-500">Visual design menggunakan konsep clean yaitu desain minimalis dengan sedikit elemen grafis.</p>
+                </div>
+              </div>
+
+              <!-- Item Poster 2 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[3/4] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/poster/Maho.jpeg" alt="GFX Anime Poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">GFX Anime - Character Concept</h4>
+                  <p class="text-xs text-gray-500">Kombinasi tipografi modern dan asset visual untuk memamerkan profil karakter anime secara estetik.</p>
+                </div>
+              </div>
+
+              <!-- Item Poster 3 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[3/4] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/poster/Micah.jpeg" alt="GFX Anime Micah Poster" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">GFX Anime - Composition Design</h4>
+                  <p class="text-xs text-gray-500">Eksplorasi tata letak visual berbasis grid dalam memotret karakter fiksi favorit.</p>
+                </div>
+              </div>
+
+              <!-- Item Poster 4 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[3/4] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/poster/thoriq.png" alt="Poster Pentas Drama" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Poster Pentas Drama</h4>
+                  <p class="text-xs text-gray-500">Poster seni pertunjukan untuk kebutuhan publikasi dan promosi pentas teater sekolah.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORI 4: VIDEO EDITING -->
+        <div class="border-b border-gray-200 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 sticky top-12">
+              <span class="text-xs font-mono text-amber-600 font-bold block mb-2">Category 04</span>
+              <h3 class="text-2xl font-bold tracking-tight mb-3">Video Editing</h3>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4">Dynamic cutting rhythms, sound design layer assembly, and motion graphics alignment tailored to digital media branding.</p>
+              <span class="inline-block bg-amber-50 text-amber-700 font-mono text-[10px] font-bold px-2.5 py-1 rounded-full">Tools: Premiere Pro / CapCut</span>
+            </div>
+            
+            <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Item Video 1 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-video bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/medsos/kalimasamba.png" alt="Clip Timothy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform">▶</span>
+                  </div>
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Akun clip Timothy</h4>
+                  <p class="text-xs text-gray-500">Kurator konten pendek dan klip video edukasi bermitra dengan Akademi Crypto.</p>
+                </div>
+              </div>
+
+              <!-- Item Video 2 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-video bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/medsos/kemba.png" alt="Meme and Clip Account" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform">▶</span>
+                  </div>
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Akun Meme & Clip Kasual</h4>
+                  <p class="text-xs text-gray-500">Eksperimen suntingan video kreatif kasual bertema meme untuk media sosial.</p>
+                </div>
+              </div>
+
+              <!-- Item Video 3 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-video bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/medsos/rusdi.png" alt="MLBB Clip Account" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform">▶</span>
+                  </div>
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Akun Clip MLBB</h4>
+                  <p class="text-xs text-gray-500">Pembuatan klip gameplay dinamis untuk tantangan event kreator resmi Mobile Legends.</p>
+                </div>
+              </div>
+
+              <!-- Item Video 4 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-video bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/medsos/micah.png" alt="Anime Theme Video Clip" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                  <div class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-12 h-12 bg-white/90 rounded-full flex items-center justify-center text-xl shadow-md group-hover:scale-110 transition-transform">▶</span>
+                  </div>
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Akun Tematik Girls und Panzer</h4>
+                  <p class="text-xs text-gray-500">Penyuntingan klip video tematik anime fiksi militer dengan sinkronisasi musik.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- KATEGORI 5: AI AUTOMATION -->
+        <div class="border-b border-gray-200 pb-16">
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+            <div class="md:col-span-4 sticky top-12">
+              <span class="text-xs font-mono text-red-600 font-bold block mb-2">Category 05</span>
+              <h3 class="text-2xl font-bold tracking-tight mb-3">AI Automation</h3>
+              <p class="text-gray-500 text-sm leading-relaxed mb-4">Deploying automated LLM workflows and cognitive assistance nodes optimized to clear systemic administrative bottlenecks.</p>
+              <span class="inline-block bg-red-50 text-red-700 font-mono text-[10px] font-bold px-2.5 py-1 rounded-full">Framework: A.P.E Prompt Engineering</span>
+            </div>
+            
+            <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+              
+              <!-- Item AI 1 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[4/3] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/chatbot/chatbot.png" alt="Kak Cerdas AI Workflow" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Chatbot Screening Struk Belanja</h4>
+                  <p class="text-xs text-gray-500">Bertujuan untuk memberikan informasi secara ringkas tentang apa saja yang dibeli, harganya, tempat belanja, tanggal belanja, jumlah barang, dan total harga secara otomatis.</p>
+                </div>
+              </div>
+
+              <!-- Item AI 2 -->
+              <div class="group bg-white rounded-2xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-md transition-all duration-300">
+                <div class="aspect-[4/3] bg-gray-100 relative overflow-hidden flex items-center justify-center">
+                  <img src="assets/chatbot/kak_cerdas.png" alt="Kak Cerdas AI Agent Project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="p-5">
+                  <h4 class="font-bold text-base mb-1">Chatbot "Kak Cerdas"</h4>
+                  <p class="text-xs text-gray-500">Asisten kognitif bimbingan belajar berbasis AI untuk membantu siswa sekolah dasar dalam memahami materi Matematika dan Bahasa Indonesia.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </div> <!-- Penutup space-y-24 -->
+    </div> <!-- Penutup max-w-7xl -->
+  </section>
+
+  <!-- Section Footer -->
+  <section id="contact" class="py-32 bg-[#111111] text-[#FBFBFB] relative overflow-hidden">
+    <!-- Efek Latar Glow Halus -->
+    <div class="absolute bottom-0 right-0 w-96 h-96 bg-purple-900/15 rounded-full blur-[100px] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-end">
+        
+        <!-- Kolom Kiri: Ajakan Kolaborasi & Kontak Utama -->
+        <div class="md:col-span-8">
+          <span class="text-xs uppercase tracking-widest text-purple-400 font-mono block mb-4">03 / Contact</span>
+          <h2 class="text-4xl md:text-7xl font-bold tracking-tighter leading-none mb-8">
+            Let’s build something intentional together.
+          </h2>
+          <!-- Kontak Email Utama -->
+          <a href="mailto:lufhfyanandika@gmail.com" class="text-lg md:text-2xl text-gray-400 hover:text-white transition-colors duration-300 border-b border-gray-700 pb-2 inline-block">
+            lufhfyanandika@gmail.com
+          </a>
+        </div>
+        
+        <!-- Kolom Kanan: Tautan Sosial Media Interaktif -->
+        <div class="md:col-span-4 md:text-right mt-12 md:mt-0">
+          <div class="flex flex-col md:items-end space-y-4">
+            
+            <!-- LINK GITHUB -->
+            <a href="https://github.com/Lufhfykamal" target="_blank" rel="noopener noreferrer" class="group flex items-center space-x-2 text-sm text-gray-400 hover:text-white transition-all duration-300">
+              <span>GitHub Portfolio</span>
+              <span class="transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 text-xs">↗</span>
+            </a>
+
+            <!-- LINK LINKEDIN -->
+            <a href="https://linkedin.com/in/lufhfy-anandika" target="_blank" rel="noopener noreferrer" class="group flex items-center space-x-2 text-sm text-gray-400 hover:text-white transition-all duration-300">
+              <span>LinkedIn Profile</span>
+              <span class="transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 text-xs">↗</span>
+            </a>
+
+            <!-- LINK INSTAGRAM -->
+            <a href="https://instagram.com/lufhfyanandika" target="_blank" rel="noopener noreferrer" class="group flex items-center space-x-2 text-sm text-gray-400 hover:text-white transition-all duration-300">
+              <span>Instagram</span>
+              <span class="transform group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform duration-300 text-xs">↗</span>
+            </a>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bagian Copyright & Lokasi Akhir -->
+      <div class="mt-24 pt-8 border-t border-gray-800 flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500 space-y-4 sm:space-y-0">
+        <div>
+          <p>&copy; 2026 Lufhfy Anandika Pratama. Built with discipline and intent.</p>
+        </div>
+        <div class="flex space-x-6">
+          <span class="font-mono">Semarang, ID</span>
         </div>
       </div>
     </div>
